@@ -1,0 +1,11 @@
+{
+  "name": "whatsapp-ai-writer",
+  "version": "1.0.0",
+  "description": "WhatsApp AI Message Writer - Full Stack",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "start": "npm run server & npm run client"
+  }
+}
